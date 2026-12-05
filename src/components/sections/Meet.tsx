@@ -80,6 +80,33 @@ export default function Meet() {
               </motion.div>
             ))}
           </RevealGroup>
+
+          {/* build your own: the interactive wiring diagram and the device repository */}
+          <Reveal>
+            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
+              <a
+                href="https://sichmesh.github.io/sich-s3/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-gold w-full sm:w-auto"
+              >
+                <span className="relative z-10 flex items-center justify-center gap-2">
+                  {t.meet.buildCta}
+                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none">
+                    <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </span>
+              </a>
+              <a
+                href="https://github.com/sichmesh/sich-s3"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost w-full sm:w-auto"
+              >
+                {t.meet.filesCta}
+              </a>
+            </div>
+          </Reveal>
         </div>
       </div>
     </section>

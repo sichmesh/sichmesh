@@ -41,6 +41,8 @@ export const translations = {
         { k: "Position", v: "GPS" },
         { k: "Internet", v: "Not required" },
       ],
+      buildCta: "Wiring diagram",
+      filesCta: "Build files on GitHub",
     },
     vision: {
       label: "Features",
@@ -208,6 +210,8 @@ export const translations = {
         { k: "Позиція", v: "GPS" },
         { k: "Інтернет", v: "Не потрібен" },
       ],
+      buildCta: "Схема підключення",
+      filesCta: "Файли на GitHub",
     },
     vision: {
       label: "Можливості",
